@@ -1,70 +1,175 @@
-# Getting Started with Create React App
+# 🏠 PrimeEstate - Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Premium Real Estate Platform - React Frontend
 
-## Available Scripts
+## 🚀 Features
 
-In the project directory, you can run:
+- 🏘️ Browse Properties with Advanced Filters
+- 🔐 Multi-role Authentication (Buyer, Seller, Admin)
+- ❤️ Favorites System
+- 📅 Appointment Booking
+- 📱 Fully Responsive Design
+- 🎨 Modern UI with Tailwind CSS
 
-### `npm start`
+## 🛠️ Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Frontend Framework:** React 18
+- **State Management:** Redux Toolkit
+- **Routing:** React Router v6
+- **Styling:** Tailwind CSS
+- **HTTP Client:** Axios
+- **Notifications:** React Toastify
+- **Icons:** React Icons (Feather Icons)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📋 Prerequisites
 
-### `npm test`
+- Node.js (v14 or higher)
+- npm or yarn
+- Backend server running on http://localhost:5000
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## ⚙️ Installation
+```bash
+# Install dependencies
+npm install
 
-### `npm run build`
+# Create .env file
+# Add: REACT_APP_API_URL=http://localhost:5000/api
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# Start development server
+npm start
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🌐 Available Routes
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Public Routes
+- `/` - Home page
+- `/properties` - Browse all properties
+- `/properties/:id` - Property details
+- `/login` - User login
+- `/register` - User registration
 
-### `npm run eject`
+### Protected Routes (Buyer)
+- `/dashboard` - Buyer dashboard
+- `/favorites` - Saved properties
+- `/appointments` - My appointments
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Protected Routes (Seller)
+- `/seller/dashboard` - Seller dashboard
+- `/seller/properties` - My properties
+- `/seller/appointments` - Property appointments
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Protected Routes (Admin)
+- `/admin/dashboard` - Admin panel
+- `/admin/users` - User management
+- `/admin/properties` - Property approvals
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🎨 Features Overview
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### For Buyers 🛒
+- Browse verified properties
+- Advanced search filters (city, price, type, config)
+- Save favorite properties
+- Book property appointments
+- View appointment status
 
-## Learn More
+### For Sellers 🏗️
+- List properties after payment & approval
+- Manage property listings
+- View appointment requests
+- Track property statistics
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### For Admins 🔐
+- Approve/reject sellers
+- Approve/reject properties
+- View platform statistics
+- User management
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 📦 Build for Production
+```bash
+# Create optimized build
+npm run build
 
-### Code Splitting
+# Build folder will be created with production files
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🔧 Environment Variables
+```env
+REACT_APP_API_URL=http://localhost:5000/api
+REACT_APP_BASE_URL=http://localhost:5000
+```
 
-### Analyzing the Bundle Size
+## 📱 Responsive Design
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- Mobile-first approach
+- Breakpoints: sm (640px), md (768px), lg (1024px), xl (1280px)
+- Touch-friendly UI elements
+- Mobile navigation menu
 
-### Making a Progressive Web App
+## 🎯 Key Components
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Common Components
+- `Navbar` - Responsive navigation with role-based menu
+- `Footer` - Site footer with links
+- `Loading` - Loading spinner component
 
-### Advanced Configuration
+### Property Components
+- `PropertyCard` - Property listing card
+- `PropertyGrid` - Properties grid layout
+- `PropertyFilters` - Search and filter sidebar
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Auth Components
+- `ProtectedRoute` - Route authentication guard
+- `LoginForm` - User login
+- `RegisterForm` - User registration
 
-### Deployment
+## 🐛 Known Issues
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- File upload preview not implemented
+- Real-time notifications pending
+- Payment gateway integration pending (currently mocked)
 
-### `npm run build` fails to minify
+## 🚀 Future Enhancements
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- [ ] Real payment gateway integration (Razorpay/Stripe)
+- [ ] Real-time chat between buyer and seller
+- [ ] Email/SMS notifications
+- [ ] Google Maps integration
+- [ ] Property comparison feature
+- [ ] Reviews and ratings
+- [ ] Advanced analytics dashboard
+
+## 👨‍💻 Development
+```bash
+# Start dev server
+npm start
+
+# Run tests
+npm test
+
+# Check for updates
+npm outdated
+
+# Update dependencies
+npm update
+```
+
+## 📄 License
+
+This project is for educational/portfolio purposes.
+
+## 👤 Author
+
+**Rushikesh Galchelwar**
+- GitHub: [@rushiv0911](https://github.com/rushiv0911)
+- LinkedIn: [rushikeshgalchelwar](https://linkedin.com/in/rushikeshgalchelwar)
+
+## 🙏 Acknowledgments
+
+- React Team
+- Tailwind CSS
+- Redux Toolkit
+- React Icons
+
+---
+
+**Built with ❤️ using React & Tailwind CSS**
